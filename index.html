@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contractor Services</title>
+
+  <style>
+    /* Base Reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f2f2f2; /* light gray */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #555; /* muted dark gray */
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #666; /* muted gray */
+      padding: 12px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #444;
+      transform: scale(1.05);
+    }
+
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 40px 25px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #444;
+    }
+    section p, section ul {
+      font-size: 1rem;
+      margin-bottom: 20px;
+      color: #555;
+    }
+    ul { list-style: disc inside; }
+
+    /* Images */
+    .img-box {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .img-box img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid #aaa;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .img-box img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 25px;
+      font-size: 1rem;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background: #666;
+      color: #fff;
+    }
+    tr:nth-child(even) { background: #f7f7f7; }
+
+    /* Footer */
+    footer {
+      background: #555;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      border-top: 4px solid #666;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .img-box img { width: 100%; height: auto; }
+      nav { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Contractor Services</h1>
+</header>
+
+<nav>
+  <a href="#tvstand">TV Stand</a>
+  <a href="#pavement">3D Pavement</a>
+  <a href="#ceiling">Ceiling</a>
+  <a href="#prices">Prices</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="tvstand">
+  <h2>TV Stand</h2>
+  <p>Modern and stylish TV stands professionally installed for your home.</p>
+  <ul>
+    <li>Floating & wall-mounted options</li>
+    <li>LED features available</li>
+    <li>Custom-built designs</li>
+  </ul>
+  <div class="img-box">
+    <img src="tv stand.jpg" alt="TV Stand Image">
+  </div>
+</section>
+
+<section id="pavement">
+  <h2>3D Pavement</h2>
+  <p>Durable and beautiful 3D paving for driveways, walkways, and yards.</p>
+  <ul>
+    <li>Long-lasting pavement bricks</li>
+    <li>High-quality 3D patterns</li>
+    <li>Weather & slip resistant</li>
+  </ul>
+  <div class="img-box">
+    <img src="images.jfif" alt="3D Pavement Image">
+  </div>
+</section>
+
+<section id="ceiling">
+  <h2>Ceiling</h2>
+  <p>Professional ceiling installation with guaranteed quality workmanship.</p>
+  <ul>
+    <li>PVC Ceilings</li>
+    <li>Gypsum Ceilings</li>
+    <li>Suspended Ceilings</li>
+  </ul>
+  <div class="img-box">
+    <img src="FC10.webp" alt="Ceiling Image">
+  </div>
+</section>
+
+<section id="prices">
+  <h2>Price List</h2>
+  <table>
+    <tr>
+      <th>Service</th>
+      <th>Starting Price</th>
+    </tr>
+    <tr>
+      <td>TV Stand Installation</td>
+      <td>R 15 000</td>
+    </tr>
+    <tr>
+      <td>3D Pavement</td>
+      <td>R 280 per m²</td>
+    </tr>
+    <tr>
+      <td>Ceiling Installation</td>
+      <td>R 130 per m²</td>
+    </tr>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contact Details</h2>
+  <p><strong>Phone:</strong> 062 731 4299</p>
+  <p><strong>Email:</strong> Briannation@gmail.com</p>
+  <p><strong>Location:</strong> Pretoria, South Africa</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Contractor Services. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
